@@ -1,0 +1,6 @@
+{
+  "name": "AKAR",
+  "description": "AKAR (Analisis Kinerja dan Arsitektur Perencanaan) — Aplikasi penyusunan Pohon Kinerja dan Cascading Perangkat Daerah dengan lima tingkatan arsitektur kinerja, kamus indikator, analisis AI, validasi otomatis, dan ekspor poster 1 halaman.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
